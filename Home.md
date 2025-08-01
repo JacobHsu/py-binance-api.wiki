@@ -1,0 +1,10 @@
+🧠 從先到後
+
+RSI/KD/CCI → 先行超賣反彈信號  
+SAR / BB中軌 / KC中軌 / MACD 柱狀收斂 → 確認動能扭轉  
+MACD 金叉 / Supertrend 轉多 / Alligator 咬合 → 波段反轉確認  
+
+🔔 實戰提醒：
+
+若只出現 RSI/KD 反彈，而 MACD/SAR 未確認 → 屬於「短多機會」，快進快出  
+若 MACD/Supertrend 同步轉多 → 屬於「趨勢反轉」，可進行波段布局  
