@@ -10,3 +10,6 @@ MACD 金叉 / Supertrend 轉多 / Alligator 咬合 → 波段反轉確認
 
 若只出現 RSI/KD 反彈，而 MACD/SAR 未確認 → 屬於「短多機會」，快進快出  
 若 MACD/Supertrend 同步轉多 → 屬於「趨勢反轉」，可進行波段布局  
+
+
+[CoinCodex: Crypto Prices, Charts and Cryptocurrency Market Cap](https://coincodex.com/) Price Prediction
