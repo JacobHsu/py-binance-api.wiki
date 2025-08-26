@@ -13,3 +13,5 @@ MACD 金叉 / Supertrend 轉多 / Alligator 咬合 → 波段反轉確認
 
 
 [CoinCodex: Crypto Prices, Charts and Cryptocurrency Market Cap](https://coincodex.com/) Price Prediction
+
+[nautilus_trader](https://github.com/nautechsystems/nautilus_trader) trading platform and event-driven backtester 
