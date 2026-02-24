@@ -2,7 +2,7 @@
 
 ## 背景
 
-GitHub Actions 每小時自動執行並產生一筆新的 commit，長期累積後歷史會非常龐大。
+GitHub Actions 每小時自動執行並產生一筆新的 commit，長期累積後歷史會非常龐大。  
 記錄如何用 orphan branch 方式將所有歷史壓縮成一筆乾淨的 commit。
 
 ## 做法：Orphan Branch
